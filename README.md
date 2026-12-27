@@ -1,6 +1,6 @@
 # Elan 333 3D model
 
-An unofficial 3D model of the Elan 333, a 10 m cruiser-racer designed by Rob Humphreys and built by Elan in Slovenia.
+An unofficial 3D model of the Elan 333, a cruiser-racer with a hull length of 9.99 m, designed by Rob Humphreys and built by Elan in Slovenia.
 
 ![Exterior seen from the bow](images/exterior_forward.jpg)
 
@@ -35,7 +35,7 @@ This project is not affiliated with or endorsed by Elan or the designer. Product
 | OBJ | metre | +X | +Z | +Y is port |
 | STEP | millimetre | +X | +Z | +Y is port |
 
-The origin is on the centreline at the waterline, 5 m aft of the bow. OBJ files do not store units, and some CAD programs ignore them, so check the scale after import: the hull is about 10 m long.
+The origin is on the centreline at the waterline, 5 m aft of the bow. OBJ files do not store units, and some CAD programs ignore them, so check the scale after import: the hull is 9.99 m long, as stated in the brochure.
 
 ## Images
 
